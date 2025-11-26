@@ -1,0 +1,114 @@
+{% load static %}
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Foodieland - Replica</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="logo">Foodieland.</div>
+
+      <nav>
+        <a href="#">Home</a> 
+        <a href="#">Recipes</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+        <a href="#">About us</a>
+      </nav>
+
+      <div class="socials">
+        <a href="#">F</a>
+        <a href="#">T</a>
+        <a href="#">I</a>
+      </div>
+    </header>
+
+    <section class="categories-section">
+      <h2>Categories</h2>
+      <div class="categories">
+        <div class="category"><div class="icon">🍳</div><span>Breakfast</span></div>
+        <div class="category"><div class="icon">🥬</div><span>Vegan</span></div>
+        <div class="category"><div class="icon">🍖</div><span>Meat</span></div>
+        <div class="category"><div class="icon">🍰</div><span>Dessert</span></div>
+        <div class="category"><div class="icon">🥪</div><span>Lunch</span></div>
+        <div class="category"><div class="icon">🍫</div><span>Chocolate</span></div>
+      </div>
+      <button class="view-all">View All Categories</button>
+    </section>
+
+   <section class="recipes">
+  <h2>Simple and tasty recipes</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+  <div class="recipe-container">
+    <div class="card">
+      <div class="img" style="background-image:url('{% static "myapp/images/burger.jpg"%}');"></div>
+      <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+      <p>30 Minutes • Snack</p>
+    </div>
+
+    <div class="card">
+      <div class="img" style="background-image: url('{% static "myapp/images/salmon.jpg"%}');"></div>
+      <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+      <p>30 Minutes • Fish</p>
+    </div>
+
+    <div class="card">
+      <div class="img" style="background-image: url('{% static "myapp/images/pancake.jpg"%}');"></div>
+      <h3>Strawberry Oatmeal Pancake with Honey Syrup</h3>
+      <p>30 Minutes • Breakfast</p>
+    </div>
+
+    <div class="card">
+      <div class="img" style="background-image:url('{% static "myapp/images/salad.jpg"%}');"></div>
+      <h3>Fresh and Healthy Mixed Mayonnaise Salad</h3>
+      <p>30 Minutes • Healthy</p>
+    </div>
+
+    <div class="card">
+      <div class="img" style="background-image:url('{% static "myapp/images/meatballs.jpg"%}');"></div>
+      <h3>Chicken Meatballs with Cream Cheese</h3>
+      <p>30 Minutes • Meat</p>
+    </div>
+
+    <div class="card green">
+      <h3>Don't forget to eat healthy food</h3>
+      <p>www.foodieland.com</p>
+    </div>
+  </div>
+</section>
+
+    <div class="subscribe">
+      <div class="left">
+        <h2>Deliciousness to your inbox</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim</p>
+        <div class="form">
+          <input type="email" placeholder="Your email address" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>
+        <strong>Foodieland.</strong> — Created by Sabina
+      </div>
+      <div class="footer-links">
+        <a href="#">Recipes</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+        <a href="#">About us</a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
